@@ -1,7 +1,8 @@
-import type { NextConfig } from "next";
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  allowedDevOrigins: ['underling-payment-sadden.ngrok-free.dev'],
+}
 
-const nextConfig: NextConfig = {
-  /* config options here */
-};
+
 
 export default nextConfig;
