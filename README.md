@@ -328,7 +328,7 @@ This project is licensed under the MIT License.
 **Jayam Amin**
 
 - GitHub: https://github.com/Jayam07
-- LinkedIn: *(Add your LinkedIn profile here)*
+- LinkedIn: https://www.linkedin.com/in/jayam-amin-software-engineer/
 
 ---
 
